@@ -1,0 +1,135 @@
+
+/* Body Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #3969e8,
+        #7644d8
+    );
+}
+
+/* Main Container */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Card */
+
+.login-box {
+    background-color: white;
+
+    width: 400px;
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+
+.login-box h2 {
+    text-align: center;
+    font-weight: bold;
+    color: #222244;
+}
+
+/* Subtitle */
+
+.subtitle {
+    text-align: center;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* Labels */
+
+.form-label {
+    font-weight: bold;
+    color: #333333;
+}
+
+/* Input Fields */
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+/* Input Focus */
+
+.form-control:focus {
+    border-color: #6845d5;
+    box-shadow: 0 0 5px rgba(104, 69, 213, 0.3);
+}
+
+/* Login Button */
+
+.login-btn {
+    background: linear-gradient(
+        90deg,
+        #3969e8,
+        #7644d8
+    );
+
+    color: white;
+    padding: 12px;
+
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Button Hover */
+
+.login-btn:hover {
+    background: linear-gradient(
+        90deg,
+        #294fc0,
+        #6030bd
+    );
+
+    color: white;
+}
+
+/* Register Text */
+
+.register-text {
+    text-align: center;
+    margin-top: 25px;
+    color: gray;
+}
+
+/* Register Link */
+
+.register-text a {
+    color: #6845d5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+
+    .login-box {
+        width: 90%;
+        padding: 25px;
+    }
+
+}
