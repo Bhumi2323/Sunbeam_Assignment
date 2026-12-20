@@ -1,0 +1,26 @@
+body { font-family: Arial, sans-serif; background: #f5f7fb; color: #263238; }
+.navbar { background: #172554; }
+.navbar-brand { font-weight: 700; letter-spacing: 1px; }
+.nav-link { color: #fff !important; }
+.nav-link:hover { color: #ffc107 !important; }
+.hero {
+    min-height: 420px; display: flex; align-items: center;
+    color: white; background: linear-gradient(90deg, rgba(15,35,80,.82), rgba(15,35,80,.25)),
+    url('images/home.jpg') center/cover no-repeat;
+}
+.hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; }
+.section { padding: 55px 0; }
+.section-title { color: #172554; font-weight: 700; }
+.info-card { border: 0; border-radius: 14px; box-shadow: 0 5px 18px rgba(0,0,0,.08); height: 100%; }
+.info-card img { height: 190px; object-fit: cover; border-radius: 14px 14px 0 0; }
+.btn-main { background: #315bd6; color: white; border: 0; }
+.btn-main:hover { background: #2447b0; color: white; }
+.page-banner { background: linear-gradient(120deg,#315bd6,#764ba2); color: white; padding: 55px 0; }
+.content-img { width: 100%; max-height: 360px; object-fit: cover; border-radius: 14px; }
+.form-control { min-height: 44px; }
+.footer { background: #172554; color: white; padding: 24px 0; margin-top: 45px; }
+.footer a { color: white; text-decoration: none; }
+@media (max-width: 576px) {
+    .hero { min-height: 350px; text-align: center; }
+    .section { padding: 38px 0; }
+}
